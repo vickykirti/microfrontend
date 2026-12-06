@@ -1,0 +1,19 @@
+{
+  "name": "micro-frontend-platform",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "shell",
+    "react-remotes/*",
+    "vue-remotes/*"
+  ],
+  "scripts": {
+    "dev:shell": "npm run dev --workspace shell",
+    "start:products": "npm run build --workspace react-remotes/products && npm run serve --workspace react-remotes/products",
+    "start:cart": "npm run build --workspace react-remotes/cart && npm run serve --workspace react-remotes/cart",
+    "start:profile": "npm run build --workspace react-remotes/profile && npm run serve --workspace react-remotes/profile",
+    "start:dashboard": "npm run build --workspace vue-remotes/dashboard && npm run serve --workspace vue-remotes/dashboard",
+    "start:reports": "npm run build --workspace vue-remotes/reports && npm run serve --workspace vue-remotes/reports",
+    "build": "npm run build --workspaces --if-present"
+  }
+}
