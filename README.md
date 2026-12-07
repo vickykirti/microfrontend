@@ -51,7 +51,3 @@ npm run build
 - The shell uses React Router-free local navigation to keep the example small.
 - Vue remotes expose mount/unmount functions. The React shell mounts them into a DOM element; it does not try to render Vue components as React components.
 - React remotes share React and React DOM with the shell. Vue remotes bundle Vue independently.
-
-## Additional Notes
-
-- Above all the project was built with the help of AI only as assistance.
